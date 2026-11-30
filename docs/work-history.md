@@ -18,6 +18,7 @@ timeline
     Mar 2022 - Apr 2023 : Nitor Infotech : Technical Writer
     May 2021 - Mar 2022 : Globaldata : Associate Editor
     May 2019 - Jun 2020 : Onward Technologies : Technical Writer
+```
 
 ## Professional Experience
 
