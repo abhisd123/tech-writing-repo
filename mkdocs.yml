@@ -15,8 +15,12 @@ nav:
   - Architecture Guide: architecture-guide.md
 
 markdown_extensions:
-  - admonition # Enables colored warning/note callout boxes
-  - pymdownx.details # Allows collapsible UI blocks
-  - pymdownx.superfences # Allows complex nested code blocks
+  - admonition
+  - pymdownx.details
   - pymdownx.tabbed:
-      alternate_style: true # Enables clickable tabs for code blocks
+      alternate_style: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_mermaid_format
