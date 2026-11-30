@@ -13,6 +13,7 @@ nav:
   - API Reference: api-reference.md
   - Release Notes: release-notes.md
   - Architecture Guide: architecture-guide.md
+  - Work History: work-history.md
 
 markdown_extensions:
   - admonition
